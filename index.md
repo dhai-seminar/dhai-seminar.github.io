@@ -21,14 +21,16 @@ The ambition of this seminar is to be one of the places where this coupling is s
 Venue
 ===========================
 
-The seminar takes place on every second Tuesday each month from 10am-12pm at the <a href="https://www.bnf.fr/">Bibliothèque nationale de France (BnF)</a>, Site François-Mitterrand - Salle 70. Attendance is free, and no registration is required.
+The seminar takes place on every second Tuesday each month from 10am-12pm usually at the <a href="https://www.bnf.fr/">Bibliothèque nationale de France (BnF)</a>, Site François-Mitterrand - Salle 70. Attendance is free, and no registration is required.
 
 Accès : Entrée Est, face à la rue Emile Durkheim 75013 Paris.
+
+Some thematic sessions may be held elsewhere. Make sure to check the venue in the list of seminars.
 
 Seminars (2026-27)
 ===========================
 <p>
-  The upcoming seminar session is <span class="seminar-highlight">highlighted</span>.
+  The upcoming seminar session is <span class="seminar-highlight">highlighted.</span>
 </p>
 
 {% for oneitem in site.data.next %}
@@ -47,12 +49,12 @@ Past seminars
 
 You can access [here the list of past seminars](../past/).
 
-<!--
+
 Mailing list
 ===========================
 
 You can [subscribe to the mailing list from here](https://listes.services.cnrs.fr/wws/subscribe/dhai-seminaire?previous_action=info), in order to receive the announcements of the seminars.
--->
+
 
 Scientific Committee
 ============================
@@ -63,7 +65,6 @@ Scientific Committee
 - Matthieu Husson
 - [Olivier Morin](https://sites.google.com/site/sitedoliviermorin/)
 - [Thierry Poibeau](https://www.lattice.cnrs.fr/membres/direction/thierry-poibeau/)
-- [Léa Saint-Raymond](https://u-paris10.academia.edu/LéaSaintRaymond)
 - [Stefan Zieme](https://szieme.github.io)
 
 Previous Committee Members
@@ -72,6 +73,7 @@ Previous Committee Members
 - [Segolene Albouy](https://github.com/Segolene-Albouy)
 - [Jean-Baptiste Camps](http://www.chartes.psl.eu/fr/jean-baptiste-camps)
 - [Gabriel Peyré](http://www.gpeyre.com)
+- [Léa Saint-Raymond](https://u-paris10.academia.edu/LéaSaintRaymond)
 - [Scott Trigg](https://www.prairie-psai.fr/research-and-innovation/community/trigg-scott/)
 
 Supported by

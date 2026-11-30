@@ -22,6 +22,7 @@
 - speaker: "Noa Garcia"
   date: "15 December 2026"
   time: "10am-12pm"
+  highlight: true
   affiliation: "Institute for Advanced Co-Creation Studies and D3 Center, The University of Osaka"
   url: "https://www.noagarciad.com"
   title: "Style and Gender in the Generated Output: From Descriptions to Images"

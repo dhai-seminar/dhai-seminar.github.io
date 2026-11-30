@@ -25,11 +25,14 @@ The seminar takes place on every second Tuesday each month from 10am-12pm at the
 
 Accès : Entrée Est, face à la rue Emile Durkheim 75013 Paris.
 
-Next seminars (2026-27)
+Seminars (2026-27)
 ===========================
+<p>
+  The upcoming seminar session is <span class="seminar-highlight">highlighted</span>.
+</p>
 
 {% for oneitem in site.data.next %}
-<p>
+<p{% if oneitem.highlight %} class="seminar-highlight"{% endif %}>
   <b>Date:</b> {{ oneitem.date }}, {{ oneitem.time }}<br/> 
   <b>Venue:</b> {{ oneitem.room }}<br/> 
   <b>Speaker:</b> <a href="{{ oneitem.url }}">{{ oneitem.speaker }}</a>  ({{ oneitem.affiliation }})<br/>
